@@ -1,0 +1,141 @@
+year,quarter,category,instrument_type,transaction_count,transaction_amount,granularity,region,category_clean,is_p2m,quarter_start_date,quarter_label,avg_transaction_value
+2018,1,Recharge & bill payments,TOTAL,72550406,14472713558.652578,country,india,recharge_bill_payments,True,2018-01-01,Q1 2018,199.48
+2018,1,Peer-to-peer payments,TOTAL,46982705,147245883542.77402,country,india,p2p_payments,False,2018-01-01,Q1 2018,3134.04
+2018,1,Merchant payments,TOTAL,5368669,4656678915.140091,country,india,merchant_payments,True,2018-01-01,Q1 2018,867.38
+2018,1,Financial Services,TOTAL,3762820,815853105.1000277,country,india,financial_services,False,2018-01-01,Q1 2018,216.82
+2018,1,Others,TOTAL,5761576,4643217301.269438,country,india,others,False,2018-01-01,Q1 2018,805.89
+2018,2,Recharge & bill payments,TOTAL,92033715,24351225616.36898,country,india,recharge_bill_payments,True,2018-04-01,Q2 2018,264.59
+2018,2,Peer-to-peer payments,TOTAL,74558816,264767671095.31842,country,india,p2p_payments,False,2018-04-01,Q2 2018,3551.12
+2018,2,Merchant payments,TOTAL,10613941,9052859939.339659,country,india,merchant_payments,True,2018-04-01,Q2 2018,852.92
+2018,2,Financial Services,TOTAL,5186569,1176991419.239996,country,india,financial_services,False,2018-04-01,Q2 2018,226.93
+2018,2,Others,TOTAL,4973199,5027454207.140578,country,india,others,False,2018-04-01,Q2 2018,1010.91
+2018,3,Peer-to-peer payments,TOTAL,202021587,425967421714.0399,country,india,p2p_payments,False,2018-07-01,Q3 2018,2108.52
+2018,3,Recharge & bill payments,TOTAL,102290514,31364311860.394596,country,india,recharge_bill_payments,True,2018-07-01,Q3 2018,306.62
+2018,3,Merchant payments,TOTAL,25175938,12433150984.830223,country,india,merchant_payments,True,2018-07-01,Q3 2018,493.85
+2018,3,Financial Services,TOTAL,6218596,891447809.4200314,country,india,financial_services,False,2018-07-01,Q3 2018,143.35
+2018,3,Others,TOTAL,5594554,4449556277.54975,country,india,others,False,2018-07-01,Q3 2018,795.34
+2018,4,Peer-to-peer payments,TOTAL,200235002,594995709377.7327,country,india,p2p_payments,False,2018-10-01,Q4 2018,2971.49
+2018,4,Recharge & bill payments,TOTAL,131917248,39578607327.024284,country,india,recharge_bill_payments,True,2018-10-01,Q4 2018,300.03
+2018,4,Merchant payments,TOTAL,71498510,30497289208.339787,country,india,merchant_payments,True,2018-10-01,Q4 2018,426.54
+2018,4,Financial Services,TOTAL,5216165,868584631.5900131,country,india,financial_services,False,2018-10-01,Q4 2018,166.52
+2018,4,Others,TOTAL,8246415,5802659774.449921,country,india,others,False,2018-10-01,Q4 2018,703.66
+2019,1,Peer-to-peer payments,TOTAL,404841331,887893108631.5128,country,india,p2p_payments,False,2019-01-01,Q1 2019,2193.19
+2019,1,Recharge & bill payments,TOTAL,180504739,55473071028.87885,country,india,recharge_bill_payments,True,2019-01-01,Q1 2019,307.32
+2019,1,Merchant payments,TOTAL,110496541,40575915112.522,country,india,merchant_payments,True,2019-01-01,Q1 2019,367.21
+2019,1,Financial Services,TOTAL,4627353,603852042.0000324,country,india,financial_services,False,2019-01-01,Q1 2019,130.5
+2019,1,Others,TOTAL,8526177,5484252454.8204155,country,india,others,False,2019-01-01,Q1 2019,643.23
+2019,2,Peer-to-peer payments,TOTAL,384711008,1196425281586.9927,country,india,p2p_payments,False,2019-04-01,Q2 2019,3109.93
+2019,2,Recharge & bill payments,TOTAL,209898072,76865848586.98372,country,india,recharge_bill_payments,True,2019-04-01,Q2 2019,366.21
+2019,2,Merchant payments,TOTAL,206467182,73415840739.88434,country,india,merchant_payments,True,2019-04-01,Q2 2019,355.58
+2019,2,Financial Services,TOTAL,2650384,545329308.0899862,country,india,financial_services,False,2019-04-01,Q2 2019,205.75
+2019,2,Others,TOTAL,11656557,6969423863.830339,country,india,others,False,2019-04-01,Q2 2019,597.9
+2019,3,Peer-to-peer payments,TOTAL,461911865,1440512511470.7004,country,india,p2p_payments,False,2019-07-01,Q3 2019,3118.59
+2019,3,Merchant payments,TOTAL,376320628,123209398484.44376,country,india,merchant_payments,True,2019-07-01,Q3 2019,327.41
+2019,3,Recharge & bill payments,TOTAL,240103872,101520929811.06812,country,india,recharge_bill_payments,True,2019-07-01,Q3 2019,422.82
+2019,3,Financial Services,TOTAL,2870292,617120839.9299941,country,india,financial_services,False,2019-07-01,Q3 2019,215.0
+2019,3,Others,TOTAL,13804992,6705143103.510092,country,india,others,False,2019-07-01,Q3 2019,485.7
+2019,4,Peer-to-peer payments,TOTAL,703497002,1963952535223.0903,country,india,p2p_payments,False,2019-10-01,Q4 2019,2791.7
+2019,4,Merchant payments,TOTAL,456578271,174239646473.03162,country,india,merchant_payments,True,2019-10-01,Q4 2019,381.62
+2019,4,Recharge & bill payments,TOTAL,285310032,116344996244.26738,country,india,recharge_bill_payments,True,2019-10-01,Q4 2019,407.78
+2019,4,Financial Services,TOTAL,2476840,551204225.4200497,country,india,financial_services,False,2019-10-01,Q4 2019,222.54
+2019,4,Others,TOTAL,12583379,4811822509.649999,country,india,others,False,2019-10-01,Q4 2019,382.4
+2020,1,Peer-to-peer payments,TOTAL,693998661,2320557268853.593,country,india,p2p_payments,False,2020-01-01,Q1 2020,3343.75
+2020,1,Merchant payments,TOTAL,566355270,231298042209.83606,country,india,merchant_payments,True,2020-01-01,Q1 2020,408.4
+2020,1,Recharge & bill payments,TOTAL,351300991,140373550367.1558,country,india,recharge_bill_payments,True,2020-01-01,Q1 2020,399.58
+2020,1,Financial Services,TOTAL,1358171,773848137.0300016,country,india,financial_services,False,2020-01-01,Q1 2020,569.77
+2020,1,Others,TOTAL,10027019,4116905195.8207293,country,india,others,False,2020-01-01,Q1 2020,410.58
+2020,2,Peer-to-peer payments,TOTAL,631031364,2243915932390.771,country,india,p2p_payments,False,2020-04-01,Q2 2020,3555.95
+2020,2,Recharge & bill payments,TOTAL,448842692,171590686463.15784,country,india,recharge_bill_payments,True,2020-04-01,Q2 2020,382.3
+2020,2,Merchant payments,TOTAL,363275861,226908226049.51398,country,india,merchant_payments,True,2020-04-01,Q2 2020,624.62
+2020,2,Financial Services,TOTAL,1682062,1751767444.1000087,country,india,financial_services,False,2020-04-01,Q2 2020,1041.44
+2020,2,Others,TOTAL,3779461,1987466180.2098684,country,india,others,False,2020-04-01,Q2 2020,525.86
+2020,3,Peer-to-peer payments,TOTAL,916790263,3287051873253.504,country,india,p2p_payments,False,2020-07-01,Q3 2020,3585.39
+2020,3,Merchant payments,TOTAL,672019839,405291207894.2984,country,india,merchant_payments,True,2020-07-01,Q3 2020,603.09
+2020,3,Recharge & bill payments,TOTAL,436172619,204262355709.72183,country,india,recharge_bill_payments,True,2020-07-01,Q3 2020,468.31
+2020,3,Financial Services,TOTAL,2531978,2673063432.9600067,country,india,financial_services,False,2020-07-01,Q3 2020,1055.72
+2020,3,Others,TOTAL,5541374,2789907563.6502213,country,india,others,False,2020-07-01,Q3 2020,503.47
+2020,4,Peer-to-peer payments,TOTAL,1249512647,4474548495095.518,country,india,p2p_payments,False,2020-10-01,Q4 2020,3581.03
+2020,4,Merchant payments,TOTAL,1127490136,684873639322.252,country,india,merchant_payments,True,2020-10-01,Q4 2020,607.43
+2020,4,Recharge & bill payments,TOTAL,479784084,227875840842.1121,country,india,recharge_bill_payments,True,2020-10-01,Q4 2020,474.95
+2020,4,Financial Services,TOTAL,2942567,3259168195.749941,country,india,financial_services,False,2020-10-01,Q4 2020,1107.59
+2020,4,Others,TOTAL,9556404,5323095366.309718,country,india,others,False,2020-10-01,Q4 2020,557.02
+2021,1,Merchant payments,TOTAL,1467948823,844466633896.8679,country,india,merchant_payments,True,2021-01-01,Q1 2021,575.27
+2021,1,Peer-to-peer payments,TOTAL,1447600942,5170856441552.582,country,india,p2p_payments,False,2021-01-01,Q1 2021,3572.02
+2021,1,Recharge & bill payments,TOTAL,530118545,260182440730.4327,country,india,recharge_bill_payments,True,2021-01-01,Q1 2021,490.8
+2021,1,Financial Services,TOTAL,3075296,3573884778.5300817,country,india,financial_services,False,2021-01-01,Q1 2021,1162.13
+2021,1,Others,TOTAL,8851525,5199901891.8900385,country,india,others,False,2021-01-01,Q1 2021,587.46
+2021,2,Peer-to-peer payments,TOTAL,1744272888,6163165772736.494,country,india,p2p_payments,False,2021-04-01,Q2 2021,3533.37
+2021,2,Merchant payments,TOTAL,1499626469,1003530942287.5988,country,india,merchant_payments,True,2021-04-01,Q2 2021,669.19
+2021,2,Recharge & bill payments,TOTAL,685024821,300559461295.9022,country,india,recharge_bill_payments,True,2021-04-01,Q2 2021,438.76
+2021,2,Financial Services,TOTAL,3397384,3651996523.4499955,country,india,financial_services,False,2021-04-01,Q2 2021,1074.94
+2021,2,Others,TOTAL,9061732,5598131364.820071,country,india,others,False,2021-04-01,Q2 2021,617.78
+2021,3,Merchant payments,TOTAL,2316924871,1426965558783.5557,country,india,merchant_payments,True,2021-07-01,Q3 2021,615.89
+2021,3,Peer-to-peer payments,TOTAL,2215575286,7429357587018.912,country,india,p2p_payments,False,2021-07-01,Q3 2021,3353.24
+2021,3,Recharge & bill payments,TOTAL,714583744,349234592690.4992,country,india,recharge_bill_payments,True,2021-07-01,Q3 2021,488.72
+2021,3,Financial Services,TOTAL,3112160,4043342762.3300233,country,india,financial_services,False,2021-07-01,Q3 2021,1299.21
+2021,3,Others,TOTAL,13558464,7146868847.2897215,country,india,others,False,2021-07-01,Q3 2021,527.11
+2021,4,Merchant payments,TOTAL,3152394530,1995855822160.6426,country,india,merchant_payments,True,2021-10-01,Q4 2021,633.12
+2021,4,Peer-to-peer payments,TOTAL,2716561423,9203910371491.78,country,india,p2p_payments,False,2021-10-01,Q4 2021,3388.07
+2021,4,Recharge & bill payments,TOTAL,738096162,407266894783.10693,country,india,recharge_bill_payments,True,2021-10-01,Q4 2021,551.78
+2021,4,Financial Services,TOTAL,4141629,5028434834.240034,country,india,financial_services,False,2021-10-01,Q4 2021,1214.12
+2021,4,Others,TOTAL,14562602,9296993478.869577,country,india,others,False,2021-10-01,Q4 2021,638.42
+2022,1,Merchant payments,TOTAL,3748851071,2272818129376.5205,country,india,merchant_payments,True,2022-01-01,Q1 2022,606.27
+2022,1,Peer-to-peer payments,TOTAL,3074250150,10505936803336.926,country,india,p2p_payments,False,2022-01-01,Q1 2022,3417.4
+2022,1,Recharge & bill payments,TOTAL,749674246,447599848131.41187,country,india,recharge_bill_payments,True,2022-01-01,Q1 2022,597.06
+2022,1,Financial Services,TOTAL,4035100,4921211866.489969,country,india,financial_services,False,2022-01-01,Q1 2022,1219.6
+2022,1,Others,TOTAL,16393502,8422766458.459174,country,india,others,False,2022-01-01,Q1 2022,513.79
+2022,2,Merchant payments,TOTAL,4765203787,2847096877386.341,country,india,merchant_payments,True,2022-04-01,Q2 2022,597.48
+2022,2,Peer-to-peer payments,TOTAL,3506141323,12123524700463.535,country,india,p2p_payments,False,2022-04-01,Q2 2022,3457.8
+2022,2,Recharge & bill payments,TOTAL,845751926,523046092987.93964,country,india,recharge_bill_payments,True,2022-04-01,Q2 2022,618.44
+2022,2,Financial Services,TOTAL,3272822,3889787479.819907,country,india,financial_services,False,2022-04-01,Q2 2022,1188.51
+2022,2,Others,TOTAL,11241480,6711034131.16017,country,india,others,False,2022-04-01,Q2 2022,596.99
+2022,3,Merchant payments,TOTAL,5618132071,3151614767860.314,country,india,merchant_payments,True,2022-07-01,Q3 2022,560.97
+2022,3,Peer-to-peer payments,TOTAL,3957113406,12837803371386.29,country,india,p2p_payments,False,2022-07-01,Q3 2022,3244.23
+2022,3,Recharge & bill payments,TOTAL,956164949,607048699730.3645,country,india,recharge_bill_payments,True,2022-07-01,Q3 2022,634.88
+2022,3,Financial Services,TOTAL,3959631,4514223164.469998,country,india,financial_services,False,2022-07-01,Q3 2022,1140.06
+2022,3,Others,TOTAL,10005043,6725900102.770244,country,india,others,False,2022-07-01,Q3 2022,672.25
+2022,4,Merchant payments,TOTAL,6565690145,3673601044800.037,country,india,merchant_payments,True,2022-10-01,Q4 2022,559.51
+2022,4,Peer-to-peer payments,TOTAL,4459859921,14578874324207.227,country,india,p2p_payments,False,2022-10-01,Q4 2022,3268.91
+2022,4,Recharge & bill payments,TOTAL,991049281,649776847580.25,country,india,recharge_bill_payments,True,2022-10-01,Q4 2022,655.65
+2022,4,Financial Services,TOTAL,4623387,5360528394.309982,country,india,financial_services,False,2022-10-01,Q4 2022,1159.44
+2022,4,Others,TOTAL,10013085,7361492606.590162,country,india,others,False,2022-10-01,Q4 2022,735.19
+2023,1,Merchant payments,TOTAL,7205999708,3745994748195.0,country,india,merchant_payments,True,2023-01-01,Q1 2023,519.84
+2023,1,Peer-to-peer payments,TOTAL,4792478560,15924876501456.0,country,india,p2p_payments,False,2023-01-01,Q1 2023,3322.89
+2023,1,Recharge & bill payments,TOTAL,1076952638,829952832616.0,country,india,recharge_bill_payments,True,2023-01-01,Q1 2023,770.65
+2023,1,Financial Services,TOTAL,4884759,5673343900.0,country,india,financial_services,False,2023-01-01,Q1 2023,1161.44
+2023,1,Others,TOTAL,10259195,7571900579.0,country,india,others,False,2023-01-01,Q1 2023,738.06
+2023,2,Merchant payments,TOTAL,8529595637,4277821161887.0,country,india,merchant_payments,True,2023-04-01,Q2 2023,501.53
+2023,2,Peer-to-peer payments,TOTAL,5374546962,17722778868673.0,country,india,p2p_payments,False,2023-04-01,Q2 2023,3297.54
+2023,2,Recharge & bill payments,TOTAL,1190947064,904758857308.0,country,india,recharge_bill_payments,True,2023-04-01,Q2 2023,759.7
+2023,2,Financial Services,TOTAL,5195942,6364033676.0,country,india,financial_services,False,2023-04-01,Q2 2023,1224.81
+2023,2,Others,TOTAL,9341245,6919677602.0,country,india,others,False,2023-04-01,Q2 2023,740.77
+2023,3,Merchant payments,TOTAL,9868299757,4686944326058.0,country,india,merchant_payments,True,2023-07-01,Q3 2023,474.95
+2023,3,Peer-to-peer payments,TOTAL,5929662466,18342686827713.0,country,india,p2p_payments,False,2023-07-01,Q3 2023,3093.38
+2023,3,Recharge & bill payments,TOTAL,1229068434,967694654180.0,country,india,recharge_bill_payments,True,2023-07-01,Q3 2023,787.34
+2023,3,Financial Services,TOTAL,6273522,8553479441.0,country,india,financial_services,False,2023-07-01,Q3 2023,1363.43
+2023,3,Others,TOTAL,8491944,6397985054.0,country,india,others,False,2023-07-01,Q3 2023,753.42
+2023,4,Merchant payments,TOTAL,11107996161,5419672580085.0,country,india,merchant_payments,True,2023-10-01,Q4 2023,487.91
+2023,4,Peer-to-peer payments,TOTAL,6643982862,20533815852133.0,country,india,p2p_payments,False,2023-10-01,Q4 2023,3090.59
+2023,4,Recharge & bill payments,TOTAL,1247192050,1077506924551.0,country,india,recharge_bill_payments,True,2023-10-01,Q4 2023,863.95
+2023,4,Financial Services,TOTAL,7517384,9998159518.0,country,india,financial_services,False,2023-10-01,Q4 2023,1330.01
+2023,4,Others,TOTAL,8651416,6391200449.0,country,india,others,False,2023-10-01,Q4 2023,738.75
+2024,1,Merchant payments,TOTAL,12520741960,5962442621632.0,country,india,merchant_payments,True,2024-01-01,Q1 2024,476.21
+2024,1,Peer-to-peer payments,TOTAL,7335480797,22327480157794.0,country,india,p2p_payments,False,2024-01-01,Q1 2024,3043.77
+2024,1,Recharge & bill payments,TOTAL,1365204965,1150335013422.0,country,india,recharge_bill_payments,True,2024-01-01,Q1 2024,842.61
+2024,1,Financial Services,TOTAL,7419656,11806228360.0,country,india,financial_services,False,2024-01-01,Q1 2024,1591.21
+2024,1,Others,TOTAL,8290191,6518078355.0,country,india,others,False,2024-01-01,Q1 2024,786.24
+2024,2,Merchant payments,TOTAL,14634736361,6800938567813.0,country,india,merchant_payments,True,2024-04-01,Q2 2024,464.71
+2024,2,Peer-to-peer payments,TOTAL,7929923251,23817818323139.0,country,india,p2p_payments,False,2024-04-01,Q2 2024,3003.54
+2024,2,Recharge & bill payments,TOTAL,1443979969,1179029035046.0,country,india,recharge_bill_payments,True,2024-04-01,Q2 2024,816.51
+2024,2,Financial Services,TOTAL,8865844,14501331707.0,country,india,financial_services,False,2024-04-01,Q2 2024,1635.64
+2024,2,Others,TOTAL,8700101,8229697142.0,country,india,others,False,2024-04-01,Q2 2024,945.93
+2024,3,Merchant payments,TOTAL,15826083595,7132485242978.0,country,india,merchant_payments,True,2024-07-01,Q3 2024,450.68
+2024,3,Peer-to-peer payments,TOTAL,8566984108,23963938754607.0,country,india,p2p_payments,False,2024-07-01,Q3 2024,2797.24
+2024,3,Recharge & bill payments,TOTAL,1409788062,1224783540794.0,country,india,recharge_bill_payments,True,2024-07-01,Q3 2024,868.77
+2024,3,Financial Services,TOTAL,10798565,17450358563.0,country,india,financial_services,False,2024-07-01,Q3 2024,1615.99
+2024,3,Others,TOTAL,7361054,8309733368.0,country,india,others,False,2024-07-01,Q3 2024,1128.88
+2024,4,Merchant payments,TOTAL,17419191808,8081429560226.0,country,india,merchant_payments,True,2024-10-01,Q4 2024,463.94
+2024,4,Peer-to-peer payments,TOTAL,9368204284,26633866936498.0,country,india,p2p_payments,False,2024-10-01,Q4 2024,2843.01
+2024,4,Recharge & bill payments,TOTAL,1392529171,1255972669825.0,country,india,recharge_bill_payments,True,2024-10-01,Q4 2024,901.94
+2024,4,Financial Services,TOTAL,32113340,18162331751.0,country,india,financial_services,False,2024-10-01,Q4 2024,565.57
+2024,4,Others,TOTAL,7217236,9369386297.0,country,india,others,False,2024-10-01,Q4 2024,1298.2
